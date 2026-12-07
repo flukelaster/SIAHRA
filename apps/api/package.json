@@ -15,16 +15,16 @@
   },
   "dependencies": {
     "@siahra/shared-types": "*",
-    "@turf/area": "^7.2.0",
-    "@turf/boolean-point-in-polygon": "^7.2.0",
+    "@turf/area": "^7.5.1",
+    "@turf/boolean-point-in-polygon": "^7.5.1",
     "@turf/helpers": "^7.2.0",
-    "@turf/intersect": "^7.2.0",
+    "@turf/intersect": "^7.5.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.23.0",
     "typescript": "^7.0.2",
     "vitest": "^4.1.12",
-    "wrangler": "^4.151.3"
+    "wrangler": "^4.171.0"
   }
 }
